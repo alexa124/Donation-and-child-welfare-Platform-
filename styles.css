@@ -89,3 +89,7 @@ a.btn{text-decoration:none}
 .auth-card+.link{display:block;margin:18px 0 0;text-align:center;font-size:13px}
 .auth-card .err{font-size:13px;line-height:1.5}
 @media(max-width:420px){.auth-brand{padding:18px 4px 22px}.auth-card{padding:20px}.auth-brand h1{font-size:27px}}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
